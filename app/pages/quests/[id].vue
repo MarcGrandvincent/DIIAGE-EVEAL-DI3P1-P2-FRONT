@@ -69,25 +69,25 @@ const handleCancel = () => router.push('/')
 <style scoped>
 .page-header {
   margin-bottom: 24px;
-}
 
-.back-link {
-  display: inline-block;
-  font-size: 0.875rem;
-  color: var(--color-primary-dark);
-  margin-bottom: 8px;
-}
+  .back-link {
+    display: inline-block;
+    font-size: 0.875rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+  }
 
-.page-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 4px;
-}
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+  }
 
-.page-header p {
-  font-size: 0.875rem;
-  color: var(--color-text-muted);
+  p {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
 }
 
 .loading-state {
@@ -102,18 +102,18 @@ const handleCancel = () => router.push('/')
 .alert {
   padding: 16px;
   border-radius: var(--radius);
-}
 
-.alert-error {
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: var(--color-danger);
-}
+  &.alert-error {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: var(--color-danger);
+  }
 
-.alert-warning {
-  background: rgba(245, 158, 11, 0.1);
-  border: 1px solid rgba(245, 158, 11, 0.3);
-  color: var(--color-warning);
+  &.alert-warning {
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    color: var(--color-warning);
+  }
 }
 </style>
 

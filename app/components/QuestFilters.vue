@@ -45,50 +45,50 @@ const emit = defineEmits<{
   gap: 16px;
   margin-bottom: 24px;
   align-items: flex-end;
-}
 
-.search-field {
-  flex: 1;
-  min-width: 250px;
-}
+  .search-field {
+    flex: 1;
+    min-width: 250px;
 
-.label {
-  display: block;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--color-text);
-  margin-bottom: 6px;
-}
+    .label {
+      display: block;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--color-text);
+      margin-bottom: 6px;
+    }
 
-.input {
-  width: 100%;
-  padding: 10px 14px;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  font-size: 0.875rem;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
+    .input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      font-size: 0.875rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
 
-.input:focus {
-  outline: none;
-  border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(0, 220, 130, 0.15);
-}
+      &:focus {
+        outline: none;
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 3px rgba(0, 220, 130, 0.15);
+      }
+    }
+  }
 
-.checkbox-field {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  font-size: 0.875rem;
-  font-weight: 500;
-  padding: 10px 0;
-}
+  .checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 10px 0;
 
-.checkbox {
-  width: 18px;
-  height: 18px;
-  accent-color: var(--color-primary);
+    .checkbox {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--color-primary);
+    }
+  }
 }
 </style>
 

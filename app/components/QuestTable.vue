@@ -89,62 +89,64 @@ const formatDate = (dateString: string): string => {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   overflow: hidden;
-}
 
-.empty-state {
-  padding: 48px;
-  text-align: center;
-  color: var(--color-text-muted);
+  .empty-state {
+    padding: 48px;
+    text-align: center;
+    color: var(--color-text-muted);
+  }
 }
 
 .table {
   width: 100%;
   border-collapse: collapse;
-}
 
-.table th {
-  background: var(--color-bg);
-  padding: 12px 16px;
-  text-align: left;
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--color-text-muted);
-  border-bottom: 1px solid var(--color-border);
-}
+  th {
+    background: var(--color-bg);
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-muted);
+    border-bottom: 1px solid var(--color-border);
 
-.table td {
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--color-border);
-  font-size: 0.875rem;
-}
+    &.actions-col {
+      text-align: right;
+    }
+  }
 
-.table tbody tr:hover {
-  background: var(--color-bg);
-}
+  td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 0.875rem;
 
-.table tbody tr:last-child td {
-  border-bottom: none;
-}
+    &.code {
+      font-family: monospace;
+      font-weight: 500;
+    }
 
-.code {
-  font-family: monospace;
-  font-weight: 500;
-}
+    &.center {
+      text-align: center;
+    }
 
-.center {
-  text-align: center;
-}
+    &.actions {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+  }
 
-.actions-col {
-  text-align: right;
-}
+  tbody tr {
+    &:hover {
+      background: var(--color-bg);
+    }
 
-.actions {
-  display: flex;
-  gap: 8px;
-  justify-content: flex-end;
+    &:last-child td {
+      border-bottom: none;
+    }
+  }
 }
 
 .badge {
@@ -153,16 +155,16 @@ const formatDate = (dateString: string): string => {
   font-size: 0.75rem;
   font-weight: 600;
   border-radius: 20px;
-}
 
-.badge-success {
-  background: rgba(34, 197, 94, 0.15);
-  color: #16a34a;
-}
+  &.badge-success {
+    background: rgba(34, 197, 94, 0.15);
+    color: #16a34a;
+  }
 
-.badge-danger {
-  background: rgba(239, 68, 68, 0.15);
-  color: #dc2626;
+  &.badge-danger {
+    background: rgba(239, 68, 68, 0.15);
+    color: #dc2626;
+  }
 }
 
 .btn {
@@ -173,35 +175,35 @@ const formatDate = (dateString: string): string => {
   border-radius: var(--radius);
   cursor: pointer;
   transition: opacity 0.2s, transform 0.1s;
-}
 
-.btn:hover {
-  opacity: 0.85;
-}
+  &:hover {
+    opacity: 0.85;
+  }
 
-.btn:active {
-  transform: scale(0.98);
-}
+  &:active {
+    transform: scale(0.98);
+  }
 
-.btn-secondary {
-  background: var(--color-bg);
-  color: var(--color-text);
-  border: 1px solid var(--color-border);
-}
+  &.btn-secondary {
+    background: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+  }
 
-.btn-success {
-  background: var(--color-success);
-  color: white;
-}
+  &.btn-success {
+    background: var(--color-success);
+    color: white;
+  }
 
-.btn-warning {
-  background: var(--color-warning);
-  color: white;
-}
+  &.btn-warning {
+    background: var(--color-warning);
+    color: white;
+  }
 
-.btn-danger {
-  background: var(--color-danger);
-  color: white;
+  &.btn-danger {
+    background: var(--color-danger);
+    color: white;
+  }
 }
 </style>
 

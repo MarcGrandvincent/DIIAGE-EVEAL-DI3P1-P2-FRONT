@@ -49,18 +49,18 @@ const handleSearch = () => {
 <style scoped>
 .page-header {
   margin-bottom: 24px;
-}
 
-.page-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 4px;
-}
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+  }
 
-.page-header p {
-  font-size: 0.875rem;
-  color: var(--color-text-muted);
+  p {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
 }
 
 .search-card {
@@ -68,41 +68,41 @@ const handleSearch = () => {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   padding: 24px;
-}
 
-.search-form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  align-items: flex-end;
-}
+  .search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-end;
 
-.form-group {
-  flex: 1;
-  min-width: 280px;
-}
+    .form-group {
+      flex: 1;
+      min-width: 280px;
 
-.label {
-  display: block;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--color-text);
-  margin-bottom: 6px;
-}
+      .label {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--color-text);
+        margin-bottom: 6px;
+      }
 
-.input {
-  width: 100%;
-  padding: 10px 14px;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  font-size: 0.875rem;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
+      .input {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius);
+        font-size: 0.875rem;
+        transition: border-color 0.2s, box-shadow 0.2s;
 
-.input:focus {
-  outline: none;
-  border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(0, 220, 130, 0.15);
+        &:focus {
+          outline: none;
+          border-color: var(--color-primary);
+          box-shadow: 0 0 0 3px rgba(0, 220, 130, 0.15);
+        }
+      }
+    }
+  }
 }
 
 .btn {
@@ -113,20 +113,20 @@ const handleSearch = () => {
   border-radius: var(--radius);
   cursor: pointer;
   transition: transform 0.1s, opacity 0.2s;
-}
 
-.btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
 
-.btn:active:not(:disabled) {
-  transform: scale(0.98);
-}
+  &:active:not(:disabled) {
+    transform: scale(0.98);
+  }
 
-.btn-primary {
-  background: linear-gradient(135deg, #00dc82 0%, #00b368 100%);
-  color: white;
+  &.btn-primary {
+    background: linear-gradient(135deg, #00dc82 0%, #00b368 100%);
+    color: white;
+  }
 }
 </style>
 

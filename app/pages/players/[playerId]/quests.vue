@@ -47,38 +47,38 @@ const { pending, error } = await useAsyncData(
 <style scoped>
 .page-header {
   margin-bottom: 24px;
-}
 
-.back-link {
-  display: inline-block;
-  font-size: 0.875rem;
-  color: var(--color-primary-dark);
-  margin-bottom: 8px;
-}
+  .back-link {
+    display: inline-block;
+    font-size: 0.875rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+  }
 
-.page-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 4px;
-}
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+  }
 
-.player-id {
-  font-size: 0.875rem;
-  font-family: monospace;
-  color: var(--color-text-muted);
+  .player-id {
+    font-size: 0.875rem;
+    font-family: monospace;
+    color: var(--color-text-muted);
+  }
 }
 
 .alert {
   padding: 16px;
   border-radius: var(--radius);
   margin-bottom: 24px;
-}
 
-.alert-error {
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: var(--color-danger);
+  &.alert-error {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: var(--color-danger);
+  }
 }
 
 .results-count {

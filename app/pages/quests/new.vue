@@ -43,25 +43,25 @@ const handleCancel = () => router.push('/')
 <style scoped>
 .page-header {
   margin-bottom: 24px;
-}
 
-.back-link {
-  display: inline-block;
-  font-size: 0.875rem;
-  color: var(--color-primary-dark);
-  margin-bottom: 8px;
-}
+  .back-link {
+    display: inline-block;
+    font-size: 0.875rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 8px;
+  }
 
-.page-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 4px;
-}
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+  }
 
-.page-header p {
-  font-size: 0.875rem;
-  color: var(--color-text-muted);
+  p {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
 }
 </style>
 

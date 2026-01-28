@@ -92,18 +92,20 @@ const handleToggleActive = async (id: number) => {
   align-items: center;
   gap: 16px;
   margin-bottom: 24px;
-}
 
-.header-text h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--color-text);
-  margin-bottom: 4px;
-}
+  .header-text {
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 4px;
+    }
 
-.header-text p {
-  font-size: 0.875rem;
-  color: var(--color-text-muted);
+    p {
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+    }
+  }
 }
 
 .btn {
@@ -114,32 +116,32 @@ const handleToggleActive = async (id: number) => {
   border-radius: var(--radius);
   cursor: pointer;
   transition: transform 0.1s, box-shadow 0.2s;
-}
 
-.btn:active {
-  transform: scale(0.98);
-}
+  &:active {
+    transform: scale(0.98);
+  }
 
-.btn-primary {
-  background: linear-gradient(135deg, #00dc82 0%, #00b368 100%);
-  color: white;
-  box-shadow: 0 2px 8px rgba(0, 220, 130, 0.3);
-}
+  &.btn-primary {
+    background: linear-gradient(135deg, #00dc82 0%, #00b368 100%);
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 220, 130, 0.3);
 
-.btn-primary:hover {
-  box-shadow: 0 4px 12px rgba(0, 220, 130, 0.4);
+    &:hover {
+      box-shadow: 0 4px 12px rgba(0, 220, 130, 0.4);
+    }
+  }
 }
 
 .alert {
   padding: 16px;
   border-radius: var(--radius);
   margin-bottom: 24px;
-}
 
-.alert-error {
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: var(--color-danger);
+  &.alert-error {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: var(--color-danger);
+  }
 }
 
 .results-count {
